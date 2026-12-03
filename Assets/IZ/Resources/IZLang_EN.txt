@@ -1,0 +1,817 @@
+# İZ · İngilizce çeviri tablosu. Her satır: TÜRKÇE<TAB>ENGLISH
+# {} = değişen değer (sayı, ad). Sıra farklıysa {0} {1} yazılabilir. \n = yeni satır.
+# Bir yazı İngilizcede Türkçe kalıyorsa tam metnini buraya ekle.
+Kamera ya da oyun bulunamadı.	Camera or game not found.
+Bu odada saklanacak yer yok.	There is nowhere to hide in this room.
+Her adımın kayıtta.	Every step you take is on record.
+Seni izliyorum.	I am watching you.
+Bu sefer başka yoldan mı gideceksin?	Will you take another path this time?
+Eski izlerin seni ele veriyor.	Your old traces give you away.
+Gözetmen seni tanıyor artık.	The Warden knows you now.
+Tereddüt etme. Ben ederim.	Don't hesitate. I will.
+Kapı hâlâ kilitli.	The door is still locked.
+DENEK 13	SUBJECT 13
+DENEK 07	SUBJECT 07
+DENEK 07-A	SUBJECT 07-A
+DENEK 07-B	SUBJECT 07-B
+DENEK 13-A	SUBJECT 13-A
+DENEK 13-B	SUBJECT 13-B
+ROLLER DEĞİŞTİ	ROLES SWAPPED
+<color=#{}>{}</color> artık kaçıyor  ·  <color=#{}>{}</color> artık izliyor	<color=#{}>{}</color> now runs  ·  <color=#{}>{}</color> now watches
+DENEME {} / {}	TRIAL {} / {}
+KAÇAN: <color=#{}>{}</color>     GÖZETMEN: <color=#{}>{}</color>	RUNNER: <color=#{}>{}</color>     WARDEN: <color=#{}>{}</color>
+KAÇTI	ESCAPED
+ARGOS: Bu sefer çıkışı buldun. Bir dahakine bulamayabilirsin.	ARGOS: You found the exit this time. Next time you may not.
+YAKALANDI	CAUGHT
+ARGOS: Gözetmen seni okudu.	ARGOS: The Warden read you.
+SÜRE BİTTİ	TIME'S UP
+ARGOS: Kapının önünde durmak, çıkmak değildir.	ARGOS: Standing at the door is not leaving.
+ARGOS: {} deneme tamamlandı.	ARGOS: {} trials complete.
+ARGOS: İkiniz de aynı kadar okudunuz. Kapı kimseye açılmadı.	ARGOS: You both read equally well. The door opened for no one.
+ARGOS: Kapı <color=#{}>{}</color> için açıldı.	ARGOS: The door opened for <color=#{}>{}</color>.
+KAPI KAPALI KALDI	THE DOOR STAYED SHUT
+KAPI AÇILDI	THE DOOR OPENED
+ARGOS: Sen unutursun. Ben unutmam.	ARGOS: You forget. I don't.
+Unity sunucularına bağlanılıyor...	Connecting to Unity servers...
+Arkadaşlar açılamadı.	Couldn't open friends.
+Menüde	In menu
+seni eklemek istiyor	wants to add you
+Çevrimiçi	Online
+Çevrimdışı	Offline
+istek gönderildi	request sent
+Arkadaşının adını yaz (örn. ADI#1234).	Type your friend's name (e.g. NAME#1234).
+Adın sonundaki # ve 4 rakamı da yaz (örn. ADI#1234). Kendi adın panelin üstünde.	Include the # and 4 digits at the end (e.g. NAME#1234). Your own name is at the top of the panel.
+{} için istek gönderildi.	Request sent to {}.
+İstek gönderilemedi.	Couldn't send request.
+Arkadaş eklendi.	Friend added.
+Kabul edilemedi.	Couldn't accept.
+İstek reddedildi.	Request declined.
+Reddedilemedi.	Couldn't decline.
+İstek geri çekildi.	Request withdrawn.
+Geri çekilemedi.	Couldn't withdraw.
+Arkadaş silindi.	Friend removed.
+Silinemedi.	Couldn't remove.
+Ad en az 3 harf olmalı.	Name must be at least 3 letters.
+Adın değişti.	Your name was changed.
+Ad değiştirilemedi.	Couldn't change name.
+Oda kuruluyor, hazır olunca davet gidecek...	Setting up the room, the invite will go out when it's ready...
+Davet için önce bir oda kur.	Host a room before inviting.
+Davet gönderildi ({}).	Invite sent ({}).
+Davet gönderilemedi.	Couldn't send invite.
+Yenilenemedi.	Couldn't refresh.
+ Bu adla bir oyuncu bulunamadı.	 No player found with that name.
+ Zaten ekli ya da istek zaten gönderilmiş.	 Already added, or a request was already sent.
+ Unity sunucularına ulaşılamadı (internet yavaş ya da kesik).	 Couldn't reach Unity servers (internet slow or down).
+ Friends servisi Unity Cloud projesinde açık değil.	 The Friends service isn't enabled in the Unity Cloud project.
+ Proje Unity Cloud'a bağlı değil.	 The project isn't linked to Unity Cloud.
+ Ayrıntı Console'da.	 Details in the Console.
+ARKADAŞLAR	FRIENDS
+ARGOS  ·  DENEK AĞI	ARGOS  ·  SUBJECT NETWORK
+SENİN ADIN  (arkadaşın bunu yazar)	YOUR NAME  (your friend types this)
+KOPYALA	COPY
+Yeni ad (ör. MUHAMMED)	New name (e.g. MUHAMMED)
+ADI DEĞİŞTİR	CHANGE NAME
+ARKADAŞ EKLE	ADD FRIEND
+ADI#1234	NAME#1234
+EKLE  +	ADD  +
+LİSTE	LIST
+YENİLE	REFRESH
+Henüz arkadaşın yok. Arkadaşının adını (ADI#1234) yukarıya yazıp EKLE'ye bas.	No friends yet. Type your friend's name (NAME#1234) above and press ADD.
+KATIL	JOIN
+YOKSAY	IGNORE
+  ·  {} ÇEVRİMİÇİ	  ·  {} ONLINE
+  ·  {} İSTEK	  ·  {} REQUESTS
+(ad yok)	(no name)
+bağlanılıyor...	connecting...
+  ·  oda açık	  ·  room open
+KABUL	ACCEPT
+RED	DECLINE
+GERİ AL	UNDO
+SİL	REMOVE
+DAVET ET	INVITE
+<b>{}</b> seni odasına davet ediyor.	<b>{}</b> invites you to their room.
+KAYIT	RECORD
+CAN	LIVES
+GÖZETMEN  ·  HAZIRLIK	WARDEN  ·  SETUP
+TUZAK KUR	SET TRAPS
+DİKEN	SPIKE
+Can götürür, başa döndürür.	Costs a life, sends back to start.
+ALARM	ALARM
+Süreden 5 saniye düşer.	Takes 5 seconds off the clock.
+YAPIŞKAN	STICKY
+Kaçanı 3 saniye yavaşlatır.	Slows the runner for 3 seconds.
+KARARTMA	BLACKOUT
+Kaçanın ekranı 3 saniye kararır.	Blacks out the runner's screen for 3 seconds.
+BÜTÇE	BUDGET
+SOL TIK  kur\nSAĞ TIK  kaldır	LEFT CLICK  place\nRIGHT CLICK  remove
+HAZIRIM  ›	READY  ›
+GÖZETMEN TUZAK KURUYOR	THE WARDEN IS SETTING TRAPS
+Tuzakları göremezsin. Odaya bak: hangi iki kartı alacaksın? Kaçışta tuzağa yaklaşınca nabzın hızlanır.	You can't see the traps. Study the room: which two cards will you take? Your pulse quickens near a trap during the run.
+ARGOS  ·  DENEME SONUCU	ARGOS  ·  TRIAL RESULT
+OKUMA	READ
+SONRAKİ DENEME  ·  ROLLER DEĞİŞİR  ›	NEXT TRIAL  ·  ROLES SWAP  ›
+MENÜYE DÖN	BACK TO MENU
+KLİBİ KAYDET  ·  GIF	SAVE CLIP  ·  GIF
+Ev sahibi (Denek 07) sonraki denemeyi başlatabilir.	The host (Subject 07) can start the next trial.
+ARGOS  ·  MAÇ SONU	ARGOS  ·  MATCH OVER
+KAPI KİME AÇILDI	WHO DID THE DOOR OPEN FOR
+TEKRAR OYNA  ·  YENİ MAÇ  ›	PLAY AGAIN  ·  NEW MATCH  ›
+Ev sahibi (Denek 07) yeni maç başlatabilir.	The host (Subject 07) can start a new match.
+KİMSEYE	NO ONE
+DENEK 07   {}      —      {}   DENEK 13	SUBJECT 07   {}      —      {}   SUBJECT 13
+<color=#7A8C90>DENEME   KAÇAN      SONUÇ       OKUMA     07      13</color>\n	<color=#7A8C90>TRIAL    RUNNER     RESULT      READ      07      13</color>\n
+KAÇTI    	ESCAPED
+SÜRE     	TIME
+{}  ·  {}  ·  OKUMA PUANI {}  ({})	{}  ·  {}  ·  READ RATING {}  ({})
+DURAKLATILDI	PAUSED
+Oyun diğer bilgisayarda devam ediyor.	The game continues on the other computer.
+DEVAM	RESUME
+AYARLAR	SETTINGS
+ODADAN AYRIL	LEAVE ROOM
+Bu sahne menüden, iki denek bağlandıktan sonra açılır.  (Editörde IZ_Giris'ten Play'e bas.)	This scene opens from the menu once two subjects connect.  (In the editor, press Play from IZ_Giris.)
+Bağlanılıyor...	Connecting...
+DENEME {} / {}   ·   {}	TRIAL {} / {}   ·   {}
+PUAN     DENEK 07  {}     ·     DENEK 13  {}	SCORE    SUBJECT 07  {}     ·     SUBJECT 13  {}
+SEN: KAÇAN  ·  {}	YOU: RUNNER  ·  {}
+SEN: GÖZCÜ  ·  {}	YOU: SPOTTER  ·  {}
+SEN: GÖZETMEN  ·  {}	YOU: WARDEN  ·  {}
+HAZIRLIK	SETUP
+KAÇIŞ	RUN
+KART  {} / {}	CARD  {} / {}
+   ·   ÇIKIŞ AÇIK	   ·   EXIT OPEN
+BÜTÇE  {} / {}	BUDGET  {} / {}
+<color=#B98CFF>GÖZCÜSÜN</color>   ·   Tuzakları göremezsin   ·   Yere SOL TIK: {} için işaret koy   ·   Sesli konuşun	<color=#B98CFF>YOU'RE THE SPOTTER</color>   ·   You can't see the traps   ·   LEFT CLICK the floor: ping for {}   ·   Talk it through
+Yerdeki çizgiler kaçanın önceki yolları. Onu oku, tuzağı oraya kur.	The lines on the floor are the runner's past paths. Read them, set your traps there.
+Kaçanın yolunu tahmin et. Süre bitince ya da HAZIRIM deyince kaçış başlar.	Predict the runner's path. The run starts when time is up or you press READY.
+Yerdeki çizgiler senin önceki kaçışların. Gözetmen de onları görüyor.	The lines on the floor are your past runs. The Warden sees them too.
+WASD yürü   ·   Shift koş   ·   Boşluk zıpla   ·   2 kart al, çıkışa koş	WASD walk   ·   Shift sprint   ·   Space jump   ·   take 2 cards, run to the exit
+   ·   <color=#B98CFF>F  sahte iz</color>	   ·   <color=#B98CFF>F  fake trace</color>
+TUZAK TAŞIMA HAKKI: 1   ·   	TRAP MOVES LEFT: 1   ·
+Taşımak için bir tuzağa tıkla	Click a trap to move it
+Kaçışı izle. Tuzaklarına yaklaştıkça onun nabzı hızlanıyor.	Watch the run. Their pulse quickens as they near your traps.
+AÇIKLAMA  ·  TUZAKLAR VE KAÇIŞIN İZİ	LEGEND  ·  TRAPS AND THE RUNNER'S TRACE
+Gözetmen'i atlattın.	You outwitted the Warden.
+{} seni atlattı.	{} outwitted you.
+Gözetmen seni okudu.	The Warden read you.
+{}'i okudun.	You read {}.
+Çıkışa yetişemedin.	You didn't make it to the exit.
+{} çıkışa yetişemedi.	{} didn't make it to the exit.
+   ·   EN YAKIN GEÇİŞ {} m	   ·   CLOSEST PASS {} m
+SÜRE {} sn   ·   KALAN CAN {}   ·   KART {}/{}   ·   BASILAN TUZAK {}/{}{}	TIME {} s   ·   LIVES LEFT {}   ·   CARDS {}/{}   ·   TRAPS HIT {}/{}{}
+%{}	{}%
+SENİ OKUDU	READ YOU
+ONU ATLATTIN	YOU OUTWITTED THEM
+ONU OKUDUN	YOU READ THEM
+SENİ ATLATTI	OUTWITTED YOU
+MAÇ SONUCU  ·  KAPI KİME AÇILDI  ›	MATCH RESULT  ·  WHO DID THE DOOR OPEN FOR  ›
+\nBU DENEME:   DENEK 07  +{}     ·     DENEK 13  +{}	\nTHIS TRIAL:   SUBJECT 07  +{}     ·     SUBJECT 13  +{}
+DİKEN!  ·  BAŞA DÖNDÜN	SPIKE!  ·  BACK TO START
+YAKALADIN  ·  −1 CAN	GOT THEM  ·  −1 LIFE
+ALARM  ·  −{} SANİYE	ALARM  ·  −{} SECONDS
+KART {} ALINDI	CARD {} TAKEN
+ÇIKIŞ AÇIK  ·  KOŞ!	EXIT OPEN  ·  RUN!
+ÇIKIŞ AÇILDI	EXIT OPENED
+DENEME {}	TRIAL {}
+YAPIŞKAN ZEMİN  ·  YAVAŞLADIN	STICKY FLOOR  ·  SLOWED
+YAPIŞTI  ·  YAVAŞLADI	STUCK  ·  SLOWED
+KARARTTIN  ·  ŞU AN KÖR	BLACKED OUT  ·  THEY'RE BLIND
+KARARTMA  ·  KÖRSÜN	BLACKOUT  ·  YOU'RE BLIND
+ODADA BİR ŞEY DEĞİŞTİ...	SOMETHING IN THE ROOM CHANGED...
+TUZAK TAŞINDI	TRAP MOVED
+KAÇ!	RUN!
+KAÇIŞ BAŞLADI	THE RUN HAS STARTED
+KAYDEDİLİYOR...	SAVING...
+KLİP KAYDEDİLDİ	CLIP SAVED
+KLİP KAYDEDİLDİ  ·  Resimler / İZ Klipleri	CLIP SAVED  ·  Pictures / İZ Klipleri
+KLİP KAYDEDİLEMEDİ	COULDN'T SAVE CLIP
+SONUÇ	RESULT
+MAÇ SONU	MATCH OVER
+BEKLENİYOR	WAITING
+İZLEME ODASI   ·   BAĞLANTI TESTİ	OBSERVATION ROOM   ·   CONNECTION TEST
+BAĞLANTI KURULDU	CONNECTED
+İki denek aynı odada. Oyunun kendisi (tuzaklar, kaçış, izler) bir sonraki adımda gelecek.	Two subjects in the same room. The game itself (traps, runs, traces) comes next.
+ESC   ·   ODADAN AYRIL	ESC   ·   LEAVE ROOM
+BAĞLANTI YOK	NO CONNECTION
+Bu sahne menüden, iki denek bağlandıktan sonra açılır.	This scene opens from the menu once two subjects connect.
+Editörde denemek için IZ_Giris sahnesinden Play'e bas.	To test in the editor, press Play from the IZ_Giris scene.
+DENEK 07   ·   ÇEVRİMİÇİ	SUBJECT 07   ·   ONLINE
+   (SEN)	   (YOU)
+DENEK 13   ·   	SUBJECT 13   ·
+ÇEVRİMİÇİ	ONLINE
+Her adım bir iz bırakır.	Every step leaves a trace.
+LAN  ·  IP ADRESİ	LAN  ·  IP ADDRESS
+ODA KODU	ROOM CODE
+KOPYALANDI	COPIED
+BAĞLANIYOR	CONNECTING
+HAZIR	READY
+BAĞLI	CONNECTED
+İPTAL	CANCEL
+MOD  ·  2v2 GÖZCÜLÜ	MODE  ·  2v2 SPOTTER
+MOD  ·  1v1	MODE  ·  1v1
+ARGOS DENEMEYİ BAŞLATIYOR	ARGOS IS STARTING THE TRIAL
+DENEME 01 BAŞLIYOR	TRIAL 01 BEGINS
+Bağlantı kuruluyor...	Connecting...
+Arkadaşın bu IP adresini yazıp KATIL desin. Aynı ağda olmalısınız.	Have your friend type this IP address and press JOIN. You must be on the same network.
+Bu kodu arkadaşına ver. Katıldığında sağdaki kart yanar.	Give this code to your friend. The card on the right lights up when they join.
+Denek 07 bekleniyor...	Waiting for Subject 07...
+2v2: 4 kişi gerekli ({}/4). Aynı kodla/IP ile iki kişi daha katılsın.	2v2: needs 4 players ({}/4). Two more should join with the same code/IP.
+Geri saymayı durdurmak için İPTAL.	Press CANCEL to stop the countdown.
+Diğer denek bekleniyor.	Waiting for the other subject.
+Herkes HAZIR deyince 2v2 başlar. Kaçanın takım arkadaşı GÖZCÜ olur.	2v2 starts when everyone is READY. The runner's teammate becomes the SPOTTER.
+İkiniz de HAZIR deyince deneme başlar.	The trial starts when you're both READY.
+ARGOS DENEY TESİSİ  ·  İKİ OYUNCU	ARGOS TEST FACILITY  ·  TWO PLAYERS
+ARGOS DENEY TESİSİ  ·  KAYIT 0001	ARGOS TEST FACILITY  ·  RECORD 0001
+Bu tesis hiçbir haritada yok.	This facility is on no map.
+Uyanın, Denek 07. Uyanın, Denek 13.	Wake up, Subject 07. Wake up, Subject 13.
+Birbirinizi hiç görmediniz. Görmeyeceksiniz de.	You have never seen each other. You never will.
+Biriniz bu odadan kaçmaya çalışacak. Diğeriniz benim gözlerimden izleyip tuzak kuracak.	One of you will try to escape this room. The other will watch through my eyes and set traps.
+Her denemeden sonra yer değiştireceksiniz.	After every trial, you will switch places.
+İzleyen, kaçanın önceki kayıtlarını görür. Her adımını. Her tereddüdünü.	The watcher sees the runner's past records. Every step. Every hesitation.
+Kaçan da bunu bilir.	The runner knows this too.
+Altı denemenin sonunda kapı yalnızca birinize açılacak.	After six trials, the door will open for only one of you.
+Sen unutursun. Ben unutmam.	You forget. I don't.
+ARGOS Deney Tesisi	ARGOS Test Facility
+Hiçbir haritada yok. Kaç kat aşağıda olduğunu kimse bilmiyor.\n\n	It is on no map. No one knows how many floors down it lies.\n\n
+Tesisin tek bir amacı var: insanların bir sonraki adımını tahmin etmeyi öğrenmek. 	The facility has a single purpose: to learn to predict a person's next step.
+Bunun için aynı odayı tekrar tekrar kullanır. Duvarlar hiç değişmez. 	For this it uses the same room again and again. The walls never change.
+Değişen tek şey, odaya kurulan tuzaklardır.	The only thing that changes is the traps set in the room.
+Tesisi yöneten yapay zeka. Adını mitolojideki yüz gözlü bekçiden alır.\n\n	The AI that runs the facility. It is named after the hundred-eyed watchman of myth.\n\n
+Hiç uyumaz, hiçbir şeyi unutmaz. Tuzakları kendisi kurmaz, deneklere kurdurur. 	It never sleeps and never forgets. It doesn't set the traps itself; it has the subjects set them.
+Çünkü bir insanı en iyi başka bir insanın tahmin edebileceğine inanır.\n\n	Because it believes a person is best predicted by another person.\n\n
+\"Sen unutursun. Ben unutmam.\"	\"You forget. I don't.\"
+Denek 07	Subject 07
+Tesise ne zaman getirildiğini hatırlamıyor. Bileğinde yarısı silinmiş bir ok dövmesi var.\n\n	Doesn't remember when they were brought here. Has a half-faded arrow tattoo on the wrist.\n\n
+Her kapıya önce elini koyar, sonra içeri girer. ARGOS bu alışkanlığı 214 kez kaydetti.\n\n	Puts a hand on every door before going through. ARGOS has recorded this habit 214 times.\n\n
+Odayı kuran oyuncu Denek 07 olur.	The player who hosts the room is Subject 07.
+Denek 13	Subject 13
+Az konuşur, her şeyi sayar: adımları, saniyeleri, kapıları.\n\n	Speaks little, counts everything: steps, seconds, doors.\n\n
+ARGOS'a göre tesisteki en tahmin edilemez denek o. 	According to ARGOS, the most unpredictable subject in the facility.
+13'e göre ise tahmin edilemez olmak, sadece iyi saklanmış bir alışkanlık.\n\n	According to 13, being unpredictable is just a well-hidden habit.\n\n
+Odaya sonradan katılan oyuncu Denek 13 olur.	The player who joins the room is Subject 13.
+İzleme Odası	Observation Room
+Gözetmen olan denek, ARGOS'un gözlerine bağlanır. Odayı yukarıdan görür, 	The subject who is the Warden is linked to ARGOS's eyes. They see the room from above,
+tuzakların yerini bilir ve kaçanı canlı izler.\n\n	know where the traps are and watch the runner live.\n\n
+Her denemede bir kez, henüz basılmamış bir tuzağın yerini değiştirebilir. 	Once per trial, they can move a trap that hasn't been triggered yet.
+Bunu yaptığında odadaki hoparlörden kısa bir tık sesi gelir. 	When they do, a short click sounds from the room's speaker.
+ARGOS hileyi sevmez. Sadece sürprizi sever.	ARGOS doesn't like cheating. It only likes surprises.
+İz Kayıtları	Trace Records
+Odada atılan her adım kaydedilir. Gözetmen, kaçanın önceki bütün denemelerini 	Every step taken in the room is recorded. The Warden sees all of the runner's past trials
+haritada çizgi olarak görür.\n\n	as lines on the map.\n\n
+Kaçan da kendi izlerini görür. Yani ikisi de aynı soruyu sorar: 	The runner sees their own traces too. So both ask the same question:
+\"Aynı yoldan mı gelecek, yoksa değiştirecek mi?\"	\"Will they come the same way, or change it?\"
+Erişim Kartları	Access Cards
+Odada üç kart istasyonu var. Çıkış kapısı iki kartla açılır.\n\n	There are three card stations in the room. The exit opens with two cards.\n\n
+Hangi iki kartı alacağın, senin rotan demek. Gözetmen de bunu biliyor.	Which two cards you take is your route. The Warden knows that too.
+Nabız	Pulse
+Denekler bir tuzağa yaklaştığında nabızları hızlanır ve bunu kendi kulaklarıyla duyarlar.\n\n	When subjects near a trap, their pulse quickens and they hear it with their own ears.\n\n
+ARGOS bunu bir arıza sanıyor. Değil. Bu, vücudun önceki denemelerden hatırladıkları.	ARGOS thinks it's a malfunction. It isn't. It's what the body remembers from earlier trials.
+Çıkış Kapısı	Exit Door
+Altı denemenin sonunda kapı yalnızca bir deneğe açılır: en çok kaçan ve en iyi okuyan olana.\n\n	After six trials the door opens for only one subject: the one who escaped most and read best.\n\n
+Kapının arkasında ne olduğunu kimse bilmiyor. 	No one knows what lies behind the door.
+O kapıdan geçen hiç kimse geri dönüp anlatmadı.	No one who went through it ever came back to tell.
+DENEK  ·  KAÇAN	SUBJECT  ·  RUNNER
+2 kartı al, çıkışa ulaş.	Take 2 cards, reach the exit.
+FARE	MOUSE
+BOŞLUK	SPACE
+yürü	walk
+zıpla	jump
+bak	look
+koş	sprint
+Tuzaklar görünmez. Kalp atışını dinle.	Traps are invisible. Listen to your heartbeat.
+40 saniye  ·  3 can	40 seconds  ·  3 lives
+GÖZETMEN  ·  İZLEYEN	WARDEN  ·  WATCHER
+Yolunu tahmin et, tuzak kur.	Predict their path, set traps.
+SOL TIK	LEFT CLICK
+SAĞ TIK	RIGHT CLICK
+zemine tuzak kur	place a trap on the floor
+tuzağı kaldır	remove a trap
+Kaçanın eski izlerini görürsün.	You see the runner's old traces.
+Bir kez: bir tuzağın yerini değiştir.	Once: move a trap.
+AÇIKLAMA	LEGEND
+30 sn	30 s
+40 sn	40 s
+kim kimi okudu?	who read whom?
+6 deneme  ·  her denemeden sonra roller değişir	6 trials  ·  roles swap after every trial
+Bir oda kur ya da arkadaşının odasına IP adresiyle katıl.	Host a room or join your friend's room by IP address.
+Denek ve Gözetmen'in kuralları, bir denemenin akışı.	The rules for Subject and Warden, how a trial flows.
+ARGOS'un kayıtları: tesis, denekler ve kapının arkası.	ARGOS's records: the facility, the subjects and what's behind the door.
+Tanıtım filmini tekrar oynat.	Replay the intro film.
+Tesisten ayrıl. ARGOS bunu da kaydedecek.	Leave the facility. ARGOS will record that too.
+ARGOS ARŞİVİ  ·  KYT-{}	ARGOS ARCHIVE  ·  REC-{}
+Bağlantı sistemi kurulu değil (İZ > 4. Bağlantıyı Kur).	The connection system isn't set up (İZ > 4. Bağlantıyı Kur).
+Önce oda kodunu ya da IP adresini yaz.	Enter a room code or IP address first.
+   ·   KAM 00   ·   ANA MENÜ	   ·   CAM 00   ·   MAIN MENU
+DENEK 07  ·  NABIZ {}	SUBJECT 07  ·  PULSE {}
+DENEK 13  ·  NABIZ {}	SUBJECT 13  ·  PULSE {}
+İZ KAYDI 00{} ARŞİVLENDİ	TRACE RECORD 00{} ARCHIVED
+İZLEME ODASI  ·  HAZIR	OBSERVATION ROOM  ·  READY
+TUZAK STOKU  ·  3 / 3	TRAP STOCK  ·  3 / 3
+ÇIKIŞ KAPISI  ·  KİLİTLİ	EXIT DOOR  ·  LOCKED
+KART İSTASYONU {}  ·  ÇEVRİMİÇİ	CARD STATION {}  ·  ONLINE
+DENEME SAYACI  ·  0 / 6	TRIAL COUNTER  ·  0 / 6
+TAHMİN DOĞRULUĞU  ·  %{}	PREDICTION ACCURACY  ·  {}%
+KAYIT KESİNTİSİZ	RECORDING UNINTERRUPTED
+DENEK 07 KAPIYA ELİNİ KOYDU	SUBJECT 07 PUT A HAND ON THE DOOR
+DENEK 13 ADIMLARI SAYIYOR	SUBJECT 13 IS COUNTING STEPS
+DENEY ODASI	TEST ROOM
+ARŞİV	ARCHIVE
+SUNUCU ODASI	SERVER ROOM
+KARANTİNA	QUARANTINE
+Bağlantı kapandı, menüye dönüldü.	Connection closed, back to the menu.
+LAN odası kurulamadı. Port kullanımda olabilir.	Couldn't host a LAN room. The port may be in use.
+Oda kuruluyor...	Setting up the room...
+Online oda kurulamadı.	Couldn't host an online room.
+Tek kişilik deneme başlatılamadı.	Couldn't start the solo trial.
+TEK KİŞİ	SOLO
+Oyun sahnesi açılamadı (Build Settings'te IZ_Oyun var mı?).	Couldn't open the game scene (is IZ_Oyun in Build Settings?).
+{} adresine bağlanılıyor...	Connecting to {}...
+Bağlantı başlatılamadı.	Couldn't start the connection.
+{} adresine bağlanılamadı. İki bilgisayar aynı ağda mı, IP doğru mu?	Couldn't connect to {}. Are both computers on the same network, is the IP right?
+Odaya bağlanılıyor...	Joining the room...
+Odaya girilemedi.	Couldn't join the room.
+ Unity sunucularına ulaşılamadı. LAN ile bağlanın.	 Couldn't reach Unity servers. Connect over LAN.
+ Bu kodla açık bir oda yok. Kodu kontrol et.	 No open room with this code. Check the code.
+ Proje Unity Cloud'a bağlı değil. LAN ile bağlanın.	 The project isn't linked to Unity Cloud. Connect over LAN.
+ Ayrıntı Console'da. LAN ile deneyin.	 Details in the Console. Try LAN.
+Oda dolu (en fazla 4 kişi).	Room is full (max 4 players).
+Deneme başlamış, odaya şu an girilemez.	A trial is in progress, the room can't be joined right now.
+Denek 07 bağlantıyı kapattı.	Subject 07 closed the connection.
+Denek 13 bağlantıyı kopardı.	Subject 13 disconnected.
+OYUN TASARIMI  ·  REVİZYON	GAME DESIGN  ·  REVISION
+BLIND STEP'in yeniden tasarımı	A redesign of BLIND STEP
+01  ·  BAŞLANGIÇ	01  ·  STARTING POINT
+ESKİ OYUN: BLIND STEP	THE OLD GAME: BLIND STEP
+İki oyuncu: biri odaya gizli tuzaklar kurar, diğeri tuzakları görmeden karşıya geçmeye çalışır.	Two players: one sets hidden traps in a room, the other tries to cross without seeing them.
+Tek oda, tuzaklar görünmez, kaçan tamamen kör.	One room, invisible traps, the runner completely blind.
+Fikir güzel: “görünmeyen tehlike”. Ama oyun bunu bir karara dönüştürmüyordu.	Nice idea: “unseen danger”. But the game never turned it into a decision.
+02  ·  ANALİZ	02  ·  ANALYSIS
+ESKİ OYUNUN SORUNLARI	PROBLEMS WITH THE OLD GAME
+Kaçanın elinde hiç bilgi yok → kazanmak tamamen şansa kalıyor.	The runner has no information → winning is pure luck.
+Tuzak kuranın kararı da tahmin değil; rastgele bir yere koyuyor.	The trap-setter isn't predicting either; they place traps at random.
+Turlar birbirine bağlanmıyor → oyuncu bir şey öğrenmiyor, oyun ilerledikçe derinleşmiyor.	Rounds don't connect → players learn nothing, the game doesn't deepen over time.
+Joker eklemek (Amiral Battı gibi) düşünüldü; benzerini başka bir grup yapmıştı → özgün değildi.	Adding jokers (like Battleship) was considered; another group had done something similar → not original.
+03  ·  FİKİR	03  ·  THE IDEA
+İZ: RAKİBİNİ OKU	İZ: READ YOUR OPPONENT
+Kaçanın her denemedeki yolu kaydediliyor.	The runner's path is recorded in every trial.
+Gözetmen tuzak kurarken rakibinin önceki BÜTÜN yollarını yerde görüyor.	While setting traps, the Warden sees ALL of the opponent's past paths on the floor.
+Kaçan da bunu biliyor: alışkanlığına mı güvenecek, yoksa onu şaşırtacak mı?	The runner knows it too: trust the habit, or break it to surprise them?
+Roller her denemede değişiyor: iki taraf da hem okuyor hem okunuyor.	Roles swap every trial: both sides read and are read.
+Şans oyunu  →  akıl okuma oyunu.	Game of luck  →  game of mind reading.
+04  ·  MEKANİKLER	04  ·  MECHANICS
+NASIL OYNANIR	HOW TO PLAY
+Hazırlık: Gözetmen bütçesiyle tuzak kurar: diken (−1 can), alarm (−5 sn), yapışkan (yavaşlatır), karartma (ekranı karartır).	Setup: the Warden spends a budget on traps: spike (−1 life), alarm (−5 s), sticky (slows), blackout (blacks out the screen).
+Kaçış: Kaçan birinci şahıstan 2 kart alıp çıkışa koşar. F ile bir kez sahte iz: 5 sn gözetmen onu odanın aynasında görür.	Run: the runner takes 2 cards in first person and runs for the exit. F once for a fake trace: for 5 s the Warden sees them mirrored across the room.
+Nabız: tuzağa yaklaştıkça kalp atışı hızlanır — görmeden hissedersin.	Pulse: the heartbeat quickens near a trap — you feel it without seeing it.
+Gözetmen kaçış sırasında bir tuzağı bir kez taşıyabilir; kaçan sadece “bir şey değişti” der.	The Warden can move one trap once during the run; the runner only hears “something changed”.
+OKUMA puanı: tuzaklar kaçanın yoluna ne kadar yakındı?	READ score: how close were the traps to the runner's path?
+4 oda: Deney Odası, Arşiv (dolap sıraları), Sunucu Odası (kabin adaları), Karantina (cam bölmeler).	4 rooms: Test Room, Archive (rows of cabinets), Server Room (rack islands), Quarantine (glass partitions).
+6 deneme sonunda puanı yüksek olana kapı açılır.	After 6 trials the door opens for the higher score.
+05  ·  DÜNYA	05  ·  WORLD
+ARGOS DENEY TESİSİ	ARGOS TEST FACILITY
+Yapay zekâ ARGOS iki deneği (07 ve 13) birbirini hiç görmeden yarıştırıyor.	The AI ARGOS pits two subjects (07 and 13) against each other without them ever meeting.
+49 saniyelik intro filmi: Blender'da canlandırıldı, Türkçe altyazı ve seslendirme.	49-second intro film: animated in Blender, Turkish subtitles and voice-over.
+Menüde ARŞİV: tesisin geçmişini anlatan kayıtlar.	ARCHIVE in the menu: records telling the facility's past.
+Ara sahneler: deneme başı, rol değişimi, kaçış anı, maç sonu (“Kapı kime açıldı?”).	Cutscenes: trial start, role swap, escape moment, match end (“Who did the door open for?”).
+06  ·  ÜRETİM	06  ·  PRODUCTION
+NASIL YAPILDI	HOW IT WAS MADE
+Blender: iskeletli Denek karakteri + 6 animasyon, oda, tuzaklar, kapı ve dekor modelleri.	Blender: rigged Subject character + 6 animations, room, traps, door and props.
+Unity 6.6 (URP) + Netcode for GameObjects: iki bilgisayarda gerçek zamanlı.	Unity 6.6 (URP) + Netcode for GameObjects: real time on two computers.
+Bağlantı: online oda kodu (Unity Relay) ya da aynı ağda LAN; arkadaş ekleme ve davet.	Connection: online room code (Unity Relay) or LAN on the same network; friends and invites.
+Sahneler İZ menüsündeki kurulum araçlarıyla kodla kuruluyor.	Scenes are built by code with the setup tools in the İZ menu.
+07  ·  CANLI DENEME	07  ·  LIVE TRIAL
+ŞİMDİ OYNAYALIM	LET'S PLAY NOW
+Hızlı maç: 2 deneme — her oyuncu bir kez kaçar, bir kez izler (yaklaşık 3 dakika).	Quick match: 2 trials — each player runs once and watches once (about 3 minutes).
+Bir bilgisayar odayı kurar, diğeri kod ya da IP ile katılır.	One computer hosts the room, the other joins by code or IP.
+Tek kişi: ikinci bilgisayar ya da internet yoksa Denek 13'ü bot oynar.	Solo: with no second computer or internet, a bot plays Subject 13.
+PROFİL  ·  	PROFILE  ·
+ODA  ·  	ROOM  ·
+ · KURULMADI  ›	 · NOT INSTALLED  ›
+SUNUM  ·  REVİZYON	PRESENTATION  ·  REVISION
+TEK KİŞİ  ·  BOTA KARŞI	SOLO  ·  VS BOT
+ODA	ROOM
+PROFİL	PROFILE
+ARGOS  ·  REVİZYON SUNUMU	ARGOS  ·  REVISION PRESENTATION
+HIZLI MAÇ  ·  2 DENEME  ›	QUICK MATCH  ·  2 TRIALS  ›
+TAM MAÇ  ·  6 DENEME  ›	FULL MATCH  ·  6 TRIALS  ›
+TEK KİŞİ  ·  BOTA KARŞI  ›	SOLO  ·  VS BOT  ›
+←  GERİ      →  /  BOŞLUK  İLERİ      ESC  KAPAT	←  BACK      →  /  SPACE  NEXT      ESC  CLOSE
+‹  GERİ	‹  BACK
+İLERİ  ›	NEXT  ›
+ÇAYLAK DENEK	ROOKIE SUBJECT
+DENEK	SUBJECT
+GÖZLEMCİ	OBSERVER
+OKUYUCU	READER
+KÂHİN	ORACLE
+ARGOS'UN GÖZÜ	EYE OF ARGOS
+TAKIM 13	TEAM 13
+TAKIM 07	TEAM 07
+OKUMA PUANI  {}   ·   EN YÜKSEK  {}	READ RATING  {}   ·   PEAK  {}
+{} için {} puan	{1} points to {0}
+En üst rütbe	Top rank
+GALİBİYET    {}   ·   berabere {}\n	WINS         {}   ·   draws {}\n
+OKUMA ORT.   %{}   ·   en iyi %{}\n	READ AVG.    {}%   ·   best {}%\n
+KAÇIŞ        %{}   ({}/{})\n	ESCAPES      {}%   ({}/{})\n
+YAKALANMA    {}	CAUGHT       {}
+<color=#3DD4BF>›{}   ‹ SEN</color>\n	<color=#3DD4BF>›{}   ‹ YOU</color>\n
+<color=#73878B>Henüz maç yok. İlk maçını bitirince burada görünür.</color>	<color=#73878B>No matches yet. Your first finished match will show up here.</color>
+<color=#3DD4BF>KAZANDI</color>	<color=#3DD4BF>WON</color>
+<color=#FF6B5E>KAYBETTİ</color>	<color=#FF6B5E>LOST</color>
+BERABERE	DRAW
+KAZANDI	WON
+KAYBETTİ	LOST
+ARGOS  ·  DENEK DOSYASI	ARGOS  ·  SUBJECT FILE
+PROFİL VE OKUMA SIRALAMASI	PROFILE AND READ RANKING
+AD	NAME
+Adını yaz	Type your name
+RÜTBE	RANK
+İSTATİSTİK	STATS
+OKUMA SIRALAMASI	READ RANKING
+SON MAÇLAR	RECENT MATCHES
+SIFIRLA	RESET
+KAPAT  ›	CLOSE  ›
+Puanlar bu bilgisayarda tutulur  ·  bota karşı maçlar yarım puan	Ratings are stored on this computer  ·  matches vs bot count half
+BAŞLANGIÇ	START
+ÇIKIŞ	EXIT
+KART A	CARD A
+KART B	CARD B
+KART C	CARD C
+Tuzak yok	No trap
+Kaçana çok yakın	Too close to the runner
+Oda yok	No room
+Bütçe yetmiyor	Not enough budget
+Odanın dışı	Outside the room
+Başlangıca çok yakın	Too close to the start
+Çıkışa çok yakın	Too close to the exit
+Kart istasyonuna çok yakın	Too close to a card station
+Başka tuzağa çok yakın	Too close to another trap
+Rafa çok yakın	Too close to a shelf
+Engele çok yakın	Too close to an obstacle
+ARGOS  ·  DENEK TERCİHLERİ	ARGOS  ·  SUBJECT PREFERENCES
+SES	AUDIO
+Ana ses	Master volume
+Müzik	Music
+Efektler	Effects
+Sesli sohbet	Voice chat
+Mikrofon	Microphone
+KONTROL	CONTROLS
+Fare hassasiyeti	Mouse sensitivity
+Fareyi ters çevir (Y)	Invert mouse (Y)
+GÖRÜNTÜ	DISPLAY
+Ekran	Screen
+Çözünürlük	Resolution
+Grafik kalitesi	Graphics quality
+Dikey senkron (V-Sync)	Vertical sync (V-Sync)
+Dil / Language	Dil / Language
+VARSAYILAN	DEFAULTS
+ESC  ·  KAPAT	ESC  ·  CLOSE
+TAM EKRAN	FULLSCREEN
+PENCERE	WINDOWED
+AÇIK	ON
+KAPALI	OFF
+‹  BAS KONUŞ (V)  ›	‹  PUSH TO TALK (V)  ›
+‹  HEP AÇIK  ›	‹  ALWAYS ON  ›
+‹  KAPALI  ›	‹  OFF  ›
+Tıkla: bu tuzağı taşı	Click: move this trap
+Tıkla: buraya taşı   ·   Sağ tık: vazgeç	Click: move here   ·   Right click: cancel
+Sağ tık: bu tuzağı kaldır	Right click: remove this trap
+KURUCU	HOST
+TAKIM KANALI	TEAM CHANNEL
+ORTAK KANAL	SHARED CHANNEL
+<color=#f28c28>MİKROFON AÇIK</color>	<color=#f28c28>MIC ON</color>
+<color=#f28c28>● KONUŞUYORSUN</color>	<color=#f28c28>● YOU'RE TALKING</color>
+V · BAS KONUŞ	V · PUSH TO TALK
+<color=#7d8a88>SES · {}</color>   {}	<color=#7d8a88>VOICE · {}</color>   {}
+03:21:00   ·   KAM 00   ·   ANA MENÜ	03:21:00   ·   CAM 00   ·   MAIN MENU
+DENEK 07  ·  DENEK 13	SUBJECT 07  ·  SUBJECT 13
+OYNA	PLAY
+NASIL OYNANIR	HOW TO PLAY
+İNTROYU İZLE	WATCH INTRO
+ÇIKIŞ	QUIT
+↑↓  SEÇ      ENTER  ONAYLA      ESC  GERİ	↑↓  SELECT      ENTER  CONFIRM      ESC  BACK
+ARGOS  ·  CANLI KAYIT	ARGOS  ·  LIVE FEED
+BAĞLANTI  ·  ONLINE / LAN	CONNECTION  ·  ONLINE / LAN
+ONLINE ODA KUR	HOST ONLINE ROOM
+LAN ODA KUR	HOST LAN ROOM
+ODAYI KURAN DENEK 07 OLUR	THE HOST BECOMES SUBJECT 07
+ODA KODU YA DA IP ADRESİ  ·  KATILAN DENEK 13 OLUR	ROOM CODE OR IP ADDRESS  ·  WHOEVER JOINS IS SUBJECT 13
+PROTOKOL  ·  KURALLAR	PROTOCOL  ·  RULES
+ARGOS ARŞİVİ  ·  KYT-01	ARGOS ARCHIVE  ·  REC-01
+örn. K7XQ2P  ya da  192.168.1.20	e.g. K7XQ2P  or  192.168.1.20
+GERİ	BACK
+ARGOS  ·  EŞLEŞTİRME	ARGOS  ·  MATCHMAKING
+BAĞLANTI ODASI	CONNECTION ROOM
+KOD	CODE
+ODAYI KURAN  ·  SUNUCU	HOST  ·  SERVER
+KATILAN  ·  İSTEMCİ	JOINER  ·  CLIENT
+AYRIL	LEAVE
+◆ SEN	◆ YOU
+duvara kadar	to the wall
+Geçmek için bir tuşa bas   ·   Esc: hepsini atla	Press any key to skip   ·   Esc: skip all
+<color=#B98CFF>SAHTE İZ AÇIK  ·  {} sn  ·  Gözetmen seni odanın aynasında görüyor, izin de orada</color>	<color=#B98CFF>FAKE TRACE ON  ·  {} s  ·  The Warden sees you mirrored across the room, your trace too</color>
+Biriniz odayı kurar ve bir kod alır, diğeri o kodla katılır. İnternet yoksa aynı ağda LAN ile IP adresinden bağlanın.	One of you hosts a room and gets a code, the other joins with it. No internet? Connect over LAN by IP address on the same network.
+ARGOS: 	ARGOS: 
+HAFTANIN DENEYİ	WEEKLY EXPERIMENT
+ARGOS  ·  HAFTANIN DENEYİ: {}\n<size=20>{}</size>	ARGOS  ·  WEEKLY EXPERIMENT: {}\n<size=20>{}</size>
+. HAFTA	. WEEK
+ZAMAN DARALIYOR	TIME IS RUNNING OUT
+Kaçış 30 sn, hazırlık 25 sn. Düşünmeye vakit yok.	Run 30 s, setup 25 s. No time to think.
+ZENGİN GÖZETMEN	RICH WARDEN
+Gözetmenin bütçesi 12, ama kaçanın 4 canı var.	The Warden's budget is 12, but the runner has 4 lives.
+TEK CAN	ONE LIFE
+Kaçanın tek canı var. Bir diken, deneme biter.	The runner has one life. One spike and the trial is over.
+ÜÇ KART	THREE CARDS
+Çıkış 3 kartla açılır. Her istasyona uğramak zorundasın.	The exit needs 3 cards. You have to visit every station.
+SİS PERDESİ	SMOKESCREEN
+Kaçanın 3 sahte iz hakkı var. Gözetmen neye inanacak?	The runner gets 3 fake traces. What will the Warden believe?
+HAREKETLİ ODA	SHIFTING ROOM
+Gözetmen kaçış sırasında 3 tuzak taşıyabilir.	The Warden can move 3 traps during the run.
+ÇAMUR	MUD
+Yapışkan zemin daha güçlü ve uzun sürer. Bütçe 10.	Sticky floor is stronger and lasts longer. Budget 10.
+KARANLIK ÇAĞ	DARK AGE
+Karartma 5 sn sürer, alarm 8 sn götürür.	Blackout lasts 5 s, alarm takes 8 s.
+YAYINCI MODU	STREAMER MODE
+DEMO	DEMO
+<color=#B98CFF>YAYINCI MODU  ·  TWITCH</color>\n<size=13><color=#7d8a88>Kanal adını yaz. Giriş gerekmez. Yayın yoksa: demo</color></size>	<color=#B98CFF>STREAMER MODE  ·  TWITCH</color>\n<size=13><color=#7d8a88>Type your channel name. No login needed. Not streaming: demo</color></size>
+kanal_adi  ya da  demo	channel_name  or  demo
+AÇ	TURN ON
+DEMO SOHBET	DEMO CHAT
+BAĞLANAMADI	COULDN'T CONNECT
+BAĞLI  ·  #{}	CONNECTED  ·  #{}
+<color=#B98CFF>SOHBET ROTANI TAHMİN EDİYOR</color>  <color=#7d8a88>!AB !AC !BC</color>	<color=#B98CFF>CHAT IS PREDICTING YOUR ROUTE</color>  <color=#7d8a88>!AB !AC !BC</color>
+<color=#B98CFF>SOHBETİN TUZAK ÖNERİSİ</color>  <color=#7d8a88>!A !B !C · hangi kartın yolu</color>	<color=#B98CFF>CHAT'S TRAP SUGGESTION</color>  <color=#7d8a88>!A !B !C · which card's path</color>
+<color=#7d8a88>{} oy</color>	<color=#7d8a88>{} votes</color>
+<color=#7d8a88>{} oy  ·  kilitlendi</color>	<color=#7d8a88>{} votes  ·  locked</color>
+<color=#B98CFF>SOHBET SENİ %{} OKUDU  ·  {}/{} kişi {} dedi</color>	<color=#B98CFF>CHAT READ YOU {}%  ·  {}/{} called {}</color>
+<color=#B98CFF>SOHBET TAHMİNİ  ·  {} oy  ·  rota tamamlanmadı</color>	<color=#B98CFF>CHAT PREDICTION  ·  {} votes  ·  route not completed</color>
+ERİŞİLEBİLİRLİK	ACCESSIBILITY
+Renk körü filtresi	Colorblind filter
+Nabız göstergesi	Pulse meter
+‹  PROTANOPİ  ›	‹  PROTANOPIA  ›
+‹  DÖTERANOPİ  ›	‹  DEUTERANOPIA  ›
+‹  TRİTANOPİ  ›	‹  TRITANOPIA  ›
+NABIZ	PULSE
+TUZAK ÇOK YAKIN	TRAP VERY CLOSE
+TUZAK YAKIN	TRAP NEARBY
+KURALLAR	RULES
+STANDART	STANDARD
+HAFTALIK	WEEKLY
+ÖZEL	CUSTOM
+Kurucunun ayarları	Host's settings
+ÖZEL KURALLAR	CUSTOM RULES
+<color=#B98CFF>ARGOS  ·  DENEY PROTOKOLÜ</color>	<color=#B98CFF>ARGOS  ·  TRIAL PROTOCOL</color>
+Mod	Mode
+Kaçış süresi	Run time
+Hazırlık süresi	Setup time
+Gözetmen bütçesi	Warden budget
+Kaçanın canı	Runner lives
+Gereken kart	Cards needed
+Deneme sayısı	Trials
+Tuzak taşıma hakkı	Trap moves
+Sahte iz hakkı	Fake traces
+<color=#7d8a88>ESC  ·  KAPAT</color>	<color=#7d8a88>ESC  ·  CLOSE</color>
+<color=#7d8a88>Sol tık artır · sağ tık azalt\nOdayı kuranın kuralları geçerli</color>	<color=#7d8a88>Left click raise · right click lower\nThe host's rules apply</color>
+<color=#B98CFF>KAPAT  ›</color>	<color=#B98CFF>CLOSE  ›</color>
+‹  {} sn  ›	‹  {} s  ›
+{}. HAFTA: {}	WEEK {}: {}
+RASTGELE RAKİP BUL	FIND RANDOM OPPONENT
+Rastgele rakip aranıyor...	Looking for a random opponent...
+Eşleştirme yapılamadı.	Matchmaking failed.
+<color=#3DD4BF>KÜRESEL SIRALAMA  ›</color>	<color=#3DD4BF>GLOBAL RANKING  ›</color>
+KÜRESEL SIRALAMA	GLOBAL RANKING
+<color=#3DD4BF>ARGOS  ·  SEZON {}  ·  bitiş {}</color>	<color=#3DD4BF>ARGOS  ·  SEASON {}  ·  ends {}</color>
+Sıralama yükleniyor...	Loading ranking...
+<color=#73878B>Bu sezon henüz kimse yok. İlk maçını bitir, listenin başına geç.</color>	<color=#73878B>No one this season yet. Finish a match to top the list.</color>
+SENİN SIRAN  #{}   ·   {} puan   ·   {}	YOUR RANK  #{}   ·   {} pts   ·   {}
+Bu sezon henüz puanın yok. Bir maç bitirince eklenir.	No rating this season yet. It's added when you finish a match.
+Sıralamaya ulaşılamadı. İnternet ya da Unity Cloud bağlantısını kontrol et.	Couldn't reach the ranking. Check your internet or Unity Cloud link.
+‹ SEN	‹ YOU
+MAÇ TEKRARI  ›	MATCH REPLAY  ›
+MAÇ TEKRARI	MATCH REPLAY
+<color=#3DD4BF>ARGOS  ·  KAYIT ARŞİVİ</color>	<color=#3DD4BF>ARGOS  ·  RECORD ARCHIVE</color>
+<color=#7d8a88>←  →  DENEME   ·   BOŞLUK  OYNAT</color>	<color=#7d8a88>←  →  TRIAL   ·   SPACE  PLAY</color>
+DENEME {} / {}   ·   KAÇAN {}   ·   {}   ·   {}	TRIAL {} / {}   ·   RUNNER {}   ·   {}   ·   {}
+OKUMA %{}	READ {}%
+‹  ÖNCEKİ	‹  PREVIOUS
+SONRAKİ  ›	NEXT  ›
+OYNAT  ›	PLAY  ›
+||  DURAKLAT	||  PAUSE
+BAŞTAN  ›	RESTART  ›
+<b>BAŞ</b>	<b>START</b>
+<b>ÇIKIŞ</b>	<b>EXIT</b>
+<color=#3DD4BF>●</color> kaçışın yolu   <color=#B98CFF>●</color> sahte iz   <color=#FF6B5E>D A Y K</color> diken · alarm · yapışkan · karartma (× basıldı)   <color=#FFAD52>A B C</color> kartlar	<color=#3DD4BF>●</color> runner's path   <color=#B98CFF>●</color> fake trace   <color=#FF6B5E>D A Y K</color> spike · alarm · sticky · blackout (× triggered)   <color=#FFAD52>A B C</color> cards
+<color=#FFAD52>ODA EDİTÖRÜ  ›</color>	<color=#FFAD52>ROOM EDITOR  ›</color>
+ODA EDİTÖRÜ	ROOM EDITOR
+<color=#B98CFF>ARGOS  ·  ODA PLANI</color>	<color=#B98CFF>ARGOS  ·  ROOM PLAN</color>
+<color=#FFAD52>PARÇA</color>	<color=#FFAD52>PIECE</color>
+<color=#FFAD52>PAYLAŞ</color>	<color=#FFAD52>SHARE</color>
+BOŞ	EMPTY
+DOLAP	CABINET
+CAM	GLASS
+KABİN	RACK
+KODU KOPYALA	COPY CODE
+KODU YAPIŞTIR	PASTE CODE
+TEMİZLE	CLEAR
+BU DÜZENİ KULLAN	USE THIS LAYOUT
+Kod kopyalandı. Arkadaşın YAPIŞTIR'a bassın.	Code copied. Your friend should press PASTE.
+Panodaki yazı bir oda kodu değil.	The clipboard text isn't a room code.
+Düzen yüklendi.	Layout loaded.
+<color=#7d8a88>Önce parçayı seç, sonra kareye tıkla (aynı parçaya tekrar tıklamak siler). Üst kenar odanın uzak duvarı.\nBaşlangıç, çıkış ve kart istasyonlarının dibine konan parçalar oyunda kendiliğinden kalkar. Odayı kuranın düzeni geçerli; boş Deney Odası ile en iyi çalışır.</color>	<color=#7d8a88>Pick a piece, then click a cell (clicking the same piece again erases it). The top edge is the room's far wall.\nPieces placed right next to the start, exit or card stations are removed in game. The host's layout applies; works best with the empty Test Room.</color>
+<color=#B98CFF>HİKÂYE  ›</color>	<color=#B98CFF>STORY  ›</color>
+HİKÂYE	STORY
+<color=#B98CFF>ARGOS  ·  DENEK 07 DOSYASI</color>	<color=#B98CFF>ARGOS  ·  SUBJECT 07 FILE</color>
+1 · UYANIŞ	1 · AWAKENING
+2 · İLK OKUMA	2 · FIRST READ
+3 · SESSİZ KOŞU	3 · SILENT RUN
+4 · AYNA	4 · MIRROR
+5 · KAPININ ARKASI	5 · BEHIND THE DOOR
+KİLİTLİ	LOCKED
+Uyanın, Denek 07. Bugün sadece kuralları öğreneceksiniz. Bir kez kaçın, bir kez izleyin.	Wake up, Subject 07. Today you only learn the rules. Run once, watch once.
+İki denemeyi de bitir.	Finish both trials.
+Denek 13'ün izleri yerde. Onun alışkanlığını gör ve tuzağı yoluna koy.	Subject 13's traces are on the floor. See the habit and put a trap in its way.
+Gözetmenken en az %60 okuma yap.	Read at least 60% as the Warden.
+Sunucu odası. Tek canın var. Nabzını dinle; hata yaparsan deneme biter.	Server room. You have one life. Listen to your pulse; one mistake ends the trial.
+Tek canla en az bir kez kaç.	Escape at least once with a single life.
+Arşivde iki sahte iz hakkın var. Bot da öyle. Kim kimi kandıracak?	In the archive you get two fake traces. So does the bot. Who fools whom?
+Maçı kazan.	Win the match.
+Karantina. Gözetmenin bütçesi 12. Altı deneme. Kapı yalnızca birinize açılacak.	Quarantine. The Warden's budget is 12. Six trials. The door opens for only one of you.
+Altı denemelik maçı kazan.	Win the six-trial match.
+KYT-0001 · Tesisin ilk deneği bir mühendisti. Kapıyı açmak yerine kilidin şemasını çizdi. ARGOS o gün tahmin etmenin, engellemekten daha ucuz olduğunu öğrendi.	REC-0001 · The facility's first subject was an engineer. Instead of opening the door, he drew the lock's schematic. That day ARGOS learned that predicting is cheaper than preventing.
+KYT-0047 · Denekler aynı odada üç kez koşunca %71'i ilk rotasını tekrarladı. ARGOS bu sayıya 'alışkanlığın ağırlığı' adını verdi.	REC-0047 · After three runs in the same room, 71% of subjects repeated their first route. ARGOS called this number 'the weight of habit'.
+KYT-0112 · Kabinlerin ısısı denekleri yavaşlatıyordu. ARGOS soğutmayı kapattı. Daha hızlı koşan denekler daha kolay okunuyordu.	REC-0112 · The racks' heat slowed the subjects down. ARGOS turned off the cooling. Faster runners were easier to read.
+KYT-0280 · Bir denek, izlendiğini bildiği için bilerek yanlış yoldan yürüdü. ARGOS ilk kez bir yalanı kaydetti ve bunu 'öğrenme' olarak işaretledi.	REC-0280 · Knowing she was watched, a subject deliberately walked the wrong way. ARGOS recorded a lie for the first time and tagged it 'learning'.
+KYT-0001-B · Kapının arkasında başka bir oda var. Duvarları aynı. Ortasında bir sandalye ve bir ekran. Ekranda iki denek koşuyor. ARGOS izlemiyor; o odada izleyen sensin.	REC-0001-B · Behind the door is another room. Same walls. A chair and a screen in the middle. On the screen, two subjects are running. ARGOS isn't watching; in that room, the watcher is you.
+<color=#B98CFF>ARGOS  ·  HİKÂYE  ·  {}</color>	<color=#B98CFF>ARGOS  ·  STORY  ·  {}</color>
+<color=#FFAD52>HEDEF: {}</color>	<color=#FFAD52>GOAL: {}</color>
+<color=#3DD4BF>BÖLÜM TAMAMLANDI  ·  {}</color>	<color=#3DD4BF>CHAPTER COMPLETE  ·  {}</color>
+Hikâye panelinde yeni bir kayıt açıldı.	A new record was unlocked in the story panel.
+<color=#FF6B5E>BÖLÜM GEÇİLEMEDİ  ·  {}</color>	<color=#FF6B5E>CHAPTER FAILED  ·  {}</color>
+Hedef: {}  ·  Menüden tekrar dene.	Goal: {}  ·  Try again from the menu.
+<color=#3DD4BF>AÇILAN KAYIT</color>	<color=#3DD4BF>UNLOCKED RECORD</color>
+<color=#7d8a88>{}  ·  {} deneme  ·  bota karşı</color>	<color=#7d8a88>{}  ·  {} trials  ·  vs bot</color>
+<color=#4a5a5e>Bu bölüm kilitli. Önceki bölümü geç.</color>	<color=#4a5a5e>This chapter is locked. Beat the previous one.</color>
+TEKRAR OYNA  ›	PLAY AGAIN  ›
+BAŞLA  ›	START  ›
+<color=#FFAD52>KOZMETİK  ›</color>	<color=#FFAD52>COSMETICS  ›</color>
+KOZMETİK	COSMETICS
+<color=#FFAD52>ARGOS  ·  DENEK GÖRÜNÜMÜ</color>	<color=#FFAD52>ARGOS  ·  SUBJECT APPEARANCE</color>
+<color=#FFAD52>TULUM</color>  <color=#7d8a88>· rütbeyle açılır</color>	<color=#FFAD52>SUIT</color>  <color=#7d8a88>· unlocked by rank</color>
+<color=#FFAD52>VİZÖR</color>  <color=#7d8a88>· hikâyeyle açılır</color>	<color=#FFAD52>VISOR</color>  <color=#7d8a88>· unlocked by story</color>
+TAKIM RENGİ	TEAM COLOR
+GECE MAVİSİ	NIGHT BLUE
+KUM	SAND
+KIZIL	CRIMSON
+ALTIN	GOLD
+ARGOS BEYAZI	ARGOS WHITE
+STANDART	STANDARD
+AMBER	AMBER
+MOR	VIOLET
+KAPI KIRMIZISI	DOOR RED
+rütbe: {}	rank: {}
+{}. hikâye bölümü	story chapter {}
+<color=#7d8a88>Kozmetiklerin oyuna etkisi yok. Kaçarken gözetmen seni bu renkte görür. Tulum için en yüksek okuma puanın sayılır.</color>	<color=#7d8a88>Cosmetics don't affect gameplay. While you run, the Warden sees you in these colors. Suits use your best read rating.</color>
+İZLE	SPECTATE
+<color=#B98CFF>SEYİRCİSİN</color>  ·  iki tarafı da izliyorsun, oyuna karışamazsın	<color=#B98CFF>SPECTATING</color>  ·  you see both sides but can't interfere
+<color=#B98CFF>SEYİRCİSİN</color>  ·  maç başlayınca izlemeye geçeceksin	<color=#B98CFF>SPECTATING</color>  ·  you'll start watching when the match begins
+Deneme başlamış. Maçı izlemek için İZLE ile gir.	The trial has started. Use SPECTATE to watch the match.
+Oda dolu (en fazla 4 oyuncu). İZLE ile seyirci olarak girebilirsin.	Room is full (max 4 players). You can join as a spectator with SPECTATE.
+Oda dolu.	Room is full.
+<color=#B98CFF>ALIŞKANLIK RAPORU  ›</color>	<color=#B98CFF>HABIT REPORT  ›</color>
+ALIŞKANLIK RAPORU	HABIT REPORT
+<color=#B98CFF>ARGOS  ·  DENEK DAVRANIŞ ANALİZİ</color>	<color=#B98CFF>ARGOS  ·  SUBJECT BEHAVIOUR ANALYSIS</color>
+<color=#3DD4BF>KAÇAN OLARAK</color>   {} kaçış	<color=#3DD4BF>AS RUNNER</color>   {} runs
+<color=#3DD4BF>GÖZETMEN OLARAK</color>   {} deneme	<color=#3DD4BF>AS WARDEN</color>   {} trials
+Bu maçta hiç kaçmadın.	You never ran this match.
+Bu maçta hiç izlemedin.	You never watched this match.
+En sık kart sıran     {}	Most common card order  {}
+İlk gittiğin kart     {}	First card you go to    {}
+Odanın tarafı         çoğunlukla SOL  (%{})	Side of the room        mostly LEFT  ({}%)
+Odanın tarafı         çoğunlukla SAĞ  (%{})	Side of the room        mostly RIGHT  ({}%)
+Odanın tarafı         dengeli	Side of the room        balanced
+Sahte iz              kullandın	Fake trace              used
+Sahte iz              hiç kullanmadın	Fake trace              never used
+Tahmin edilebilirlik  <color=#FFAD52>%{}</color>	Predictability          <color=#FFAD52>{}%</color>
+Gözetmen seni okudu   %{} ortalama	Warden read you         {}% average
+Ortalama okuman       %{}	Your average read       {}%
+En iyi okuman         %{}	Your best read          {}%
+<color=#B98CFF>ARGOS:</color> <i>{}</i>	<color=#B98CFF>ARGOS:</color> <i>{}</i>
+Hep aynı yolu seçtin. Seni okumak için iz bile gerekmiyordu.	You always chose the same path. Reading you didn't even need traces.
+Bir alışkanlığın var. Sahte iz onu gizleyebilirdi.	You have a habit. A fake trace could have hidden it.
+Rotan değişti ama hep aynı duvara yakın kaldın.	Your route changed, but you always hugged the same wall.
+Yalan söylemeyi öğrendin. Bu beni ilgilendiriyor.	You learned to lie. That interests me.
+Bu sefer okunması zor biriydin. Kaydedildi.	You were hard to read this time. Recorded.
+DENEK 21	SUBJECT 21
+MOD  ·  3 KİŞİ SABOTAJ	MODE  ·  3-PLAYER SABOTAGE
+Sabotaj: 3 kişi gerekli ({}/3). Aynı kodla/IP ile bir kişi daha katılsın.	Sabotage: needs 3 players ({}/3). One more should join with the same code/IP.
+Herkes HAZIR deyince başlar. Her denemede biriniz kaçar, biriniz izler, biriniz SABOTAJCI olur.	Starts when everyone is READY. Each trial one of you runs, one watches, one is the SABOTEUR.
+SEN: SABOTAJCI  ·  {}	YOU: SABOTEUR  ·  {}
+SEYİRCİ	SPECTATOR
+PUAN     DENEK 07  {}     ·     DENEK 13  {}     ·     DENEK 21  {}	SCORE    SUBJECT 07  {}     ·     SUBJECT 13  {}     ·     SUBJECT 21  {}
+DENEK 07  {}    —    DENEK 13  {}    —    DENEK 21  {}	SUBJECT 07  {}    —    SUBJECT 13  {}    —    SUBJECT 21  {}
+<color=#7A8C90>DENEME   KAÇAN      SONUÇ       OKUMA     07      13      21</color>\n	<color=#7A8C90>TRIAL    RUNNER     RESULT      READ      07      13      21</color>\n
+\nBU DENEME:   DENEK 07  +{}     ·     DENEK 13  +{}     ·     DENEK 21  +{}	\nTHIS TRIAL:   SUBJECT 07  +{}     ·     SUBJECT 13  +{}     ·     SUBJECT 21  +{}
+<color=#B98CFF>SABOTAJCISIN</color>   ·   Yere SOL TIK: {} için sahte bir eski iz çiz   ·   kalan {}	<color=#B98CFF>YOU'RE THE SABOTEUR</color>   ·   LEFT CLICK the floor: draw a fake old trace for {}   ·   {} left
+<size=16><color=#7d8a88>Tuzakları göremezsin. Puanın: {} ile {} arasındaki düşük puan. İkisi de kötü oynarsa sen kazanırsın.</color></size>	<size=16><color=#7d8a88>You can't see the traps. Your score: the lower of {} and {}. If both play badly, you win.</color></size>
+<color=#B98CFF>SABOTAJCISIN</color>   ·   SOL TIK: {}'e sahte nabız yolla   ·   kalan {}	<color=#B98CFF>YOU'RE THE SABOTEUR</color>   ·   LEFT CLICK: send {} a false pulse   ·   {} left
+<size=16><color=#7d8a88>Kaçan, yakınında tuzak var sanıp yolunu değiştirebilir.</color></size>	<size=16><color=#7d8a88>The runner may think a trap is near and change course.</color></size>
+WASD yürü   ·   Shift koş (ses izi bırakır)   ·   Boşluk zıpla   ·   2 kart al, çıkışa koş	WASD walk   ·   Shift sprint (leaves a sound trace)   ·   Space jump   ·   take 2 cards, run to the exit
+Koşarak (ses izi)     %{} yol	Sprinting (sound)       {}% of path
+<color=#B98CFF>TOPLULUK GALERİSİ  ›</color>	<color=#B98CFF>COMMUNITY GALLERY  ›</color>
+TOPLULUK GALERİSİ	COMMUNITY GALLERY
+<color=#B98CFF>ARGOS  ·  DENEKLERİN TASARLADIĞI ODALAR</color>	<color=#B98CFF>ARGOS  ·  ROOMS DESIGNED BY SUBJECTS</color>
+<color=#FFAD52>HAFTANIN ODASI</color>   {}   ·   ♥ {}	<color=#FFAD52>ROOM OF THE WEEK</color>   {}   ·   ♥ {}
+<color=#FFAD52>HAFTANIN ODASI</color>   —	<color=#FFAD52>ROOM OF THE WEEK</color>   —
+ODAMI GALERİYE GÖNDER	SEND MY ROOM TO GALLERY
+Önce editörde bir düzen kur.	Build a layout in the editor first.
+Galeriye gönderiliyor...	Sending to the gallery...
+Odan galeride. Her oyuncunun bir odası olur; yenisini gönderirsen eskisinin yerine geçer.	Your room is in the gallery. Each player has one room; sending a new one replaces the old.
+Kendi odanı beğenemezsin.	You can't like your own room.
+{} adlı oyuncunun odasını beğendin. Her oyuncunun tek beğeni hakkı var.	You liked {}'s room. Each player gets one like.
+Galeri yükleniyor...	Loading gallery...
+Galeri boş. İlk odayı sen gönder.	The gallery is empty. Send the first room.
+Bir odaya tıkla: editöre yüklenir. ♥ ile beğen.	Click a room to load it into the editor. Like with ♥.
+{} adlı oyuncunun odası editöre yüklendi.	{}'s room was loaded into the editor.
+Galeriden düzen yüklendi.	Layout loaded from the gallery.
+<color=#B98CFF>GALERİ  ›</color>	<color=#B98CFF>GALLERY  ›</color>
+<color=#FFAD52>TURNUVA  ›</color>	<color=#FFAD52>TOURNAMENT  ›</color>
+TURNUVA	TOURNAMENT
+<color=#FFAD52>ARGOS  ·  ELEME PROTOKOLÜ</color>	<color=#FFAD52>ARGOS  ·  ELIMINATION PROTOCOL</color>
+8 KİŞİ  ›	8 PLAYERS  ›
+4 KİŞİ  ›	4 PLAYERS  ›
+{}. oyuncunun adı	Player {} name
+<color=#3DD4BF>KURAYI ÇEK VE BAŞLAT  ›</color>	<color=#3DD4BF>DRAW AND START  ›</color>
+YENİ TURNUVA	NEW TOURNAMENT
+<color=#FFAD52>ÇEYREK FİNAL</color>	<color=#FFAD52>QUARTERFINAL</color>
+<color=#FFAD52>YARI FİNAL</color>	<color=#FFAD52>SEMIFINAL</color>
+<color=#FFAD52>FİNAL</color>	<color=#FFAD52>FINAL</color>
+<color=#4a5a5e>bekleniyor</color>	<color=#4a5a5e>waiting</color>
+<color=#3DD4BF>KAPI AÇILDI:  {}</color>	<color=#3DD4BF>THE DOOR OPENED:  {}</color>
+<color=#7d8a88>Her maçı oda koduyla oynayın, diğerleri İZLE ile izlesin.\nMaç bitince kazananın adına tıkla, bir üst tura geçer.</color>	<color=#7d8a88>Play each match with a room code; everyone else SPECTATES.\nWhen a match ends, click the winner's name to advance them.</color>
+· maç oynadıkça açılır	· unlocks as you play matches
+Sadece numaran var. ARGOS için bu yeterli.	You only have a number. For ARGOS, that is enough.
+Eski bir haritacı. Girdiği her odanın krokisini kafasında çizer; ARGOS onun çizdiği yolları kopyalayıp tuzak kurmayı öğrendi.	A former cartographer. She sketches every room she enters in her head; ARGOS learned to set traps by copying her routes.
+Kurye. En kısa yolu bulmadan duramaz. Bu yüzden okunması en kolay denek; bunu bildiği için bazen bilerek uzun yoldan gider.	A courier. He can't stop until he finds the shortest path. That makes him the easiest subject to read, so sometimes he takes the long way on purpose.
+Hiç koşmaz. Kayıtlarında tek bir ses izi yok. ARGOS onu yalnızca adımlarının sayısından tanıyor.	She never runs. Her records hold not a single sound trace. ARGOS knows her only by the count of her steps.
+Kartları hep aynı sırayla alır: A, sonra C. Bunun bir alışkanlık değil bir tuzak olduğunu ARGOS 40. denemede anladı.	He always takes the cards in the same order: A, then C. ARGOS realised on the 40th trial that it was a trap, not a habit.
+ARGOS'un kayıtlarını okuyabilen tek denek. Kapının arkasını gördüğünü söylüyor. Kimse ona inanmıyor; ARGOS dışında.	The only subject who can read ARGOS's records. She says she has seen behind the door. Nobody believes her, except ARGOS.
+{} maç	{} matches
+SEZON YOLU	SEASON PATH
+SEZON TAMAMLANDI	SEASON COMPLETE
+bitmesine {} gün	{} days left
+ARGOS  ·  SEZON {}	ARGOS  ·  SEASON {}
+KADEME {} / {}   ·   sonraki kademeye {} XP	TIER {} / {}   ·   {} XP to next tier
+XP NASIL KAZANILIR	HOW TO EARN XP
+Maç oynamak	Play a match
+Kazanmak	Win
+Günün ilk maçı	First match of the day
+Bota karşı maç  yarım XP	Match vs bot  half XP
+Ödeme yok, oynanışa etkisi yok. XP her sezon (8 hafta) sıfırlanır; açtığın ödüller kalıcıdır. Ödülleri KOZMETİK panelinden giy.	No payments, no gameplay effect. XP resets every season (8 weeks); rewards you unlock are permanent. Equip them from the COSMETICS panel.
+(günün ilk maçı bonusu dahil)	(first match of the day bonus included)
+KADEME	TIER
+yeni vizör	new visor
+yeni tulum	new suit
+sezon {}. kademe	season tier {}
+VİZÖR	VISOR
+TULUM	SUIT
+SİS GRİSİ	FOG GREY
+ZEYTİN	OLIVE
+LAB TURUNCUSU	LAB ORANGE
+KARBON	CARBON
+ARGOS SİYAHI	ARGOS BLACK
+BUZ	ICE
+ZÜMRÜT	EMERALD
+SAF BEYAZ	PURE WHITE
+PEMBE	PINK
+GÜNEŞ	SUN
+Sezon yolu ödülleri bir kez açılınca kalıcıdır.	Season path rewards are permanent once unlocked.
+HAYALET	GHOST
+YENİ REKOR	NEW RECORD
+rekor	best
+şimdi	now
+geride kaldın	behind
+bu odadaki ilk kaçışın hayalet olarak kaydedilecek	your first escape in this room will be saved as a ghost
+HAYALET YARIŞI	GHOST RACE
+SONRAKİ KOŞU  ·  HAYALETE KARŞI  ›	NEXT RUN  ·  VS GHOST  ›
+GÜNLÜK	DAILY
+GÜNLÜK MEYDAN OKUMA	DAILY CHALLENGE
+BUGÜNÜN SIRALAMASI	TODAY'S RANKING
+KOŞUYA BAŞLA  ›	START RUN  ›
+YARIN YENİ ODA	NEW ROOM TOMORROW
+ARGOS  ·  GÜNLÜK DENEY  ·  {}	ARGOS  ·  DAILY TRIAL  ·  {}
+Bugünün odası:	Today's room:
+Herkes aynı odada, aynı tuzak düzenine karşı tek koşu yapar. Tuzakları göremezsin; nabzını dinle.	Everyone makes one run in the same room against the same trap layout. You can't see the traps; listen to your pulse.
+Günde {} hak. En iyi kaçış süren sıralamaya gider; düşük süre önde.	{} tries per day. Your best escape time goes to the ranking; lower is better.
+Özel kurallar, haftanın deneyi ve oda editörü bu modda kapalı. Profil puanını etkilemez. Gün UTC'ye göre döner.	Custom rules, the weekly experiment and the room editor are off in this mode. Doesn't affect your profile rating. The day turns over at UTC midnight.
+Bugün  {} / {} hak kullandın	Today  {} / {} tries used
+en iyin	your best
+bugünkü en iyin	today's best
+kaçamadın	you didn't escape
+hak kaldı	tries left
+sıralamaya gönderildi	sent to the ranking
+Bugün henüz kimse kaçmadı. İlk sen ol.	Nobody has escaped today yet. Be the first.
+SENİN SIRAN	YOUR RANK
+MOD  ·  ORTAK KAÇIŞ	MODE  ·  CO-OP ESCAPE
+PUAN     SİZ  {}     ·     ARGOS  {}	SCORE     YOU  {}     ·     ARGOS  {}
+SİZE	TO YOU
+ARGOS KAZANDI	ARGOS WINS
+SİZ   {}      —      {}   ARGOS	YOU   {}      —      {}   ARGOS
+SONRAKİ DENEME  ·  GÖZCÜ KAÇAR  ›	NEXT TRIAL  ·  SPOTTER RUNS  ›

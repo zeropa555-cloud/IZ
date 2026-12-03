@@ -1,3 +1,9 @@
+// ============================================================================
+// İZ · PlacedTrap.cs
+// Mekanik: İlk prototip: odaya yerleştirilen tek bir tuzak.
+// Neden:   Eski sürümün parçası; İZ'de yerini IZTrapField aldı.
+// ============================================================================
+
 using UnityEngine;
 
 public sealed class PlacedTrap : MonoBehaviour

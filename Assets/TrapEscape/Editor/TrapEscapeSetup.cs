@@ -1,3 +1,9 @@
+// ============================================================================
+// İZ · TrapEscapeSetup.cs
+// Mekanik: İlk prototipin kurulum aracı: odayı ve çıkış konsollarını yerleştirir.
+// Neden:   Eski sürümü tek tıkla kurmak için.
+// ============================================================================
+
 using UnityEditor;
 using UnityEditor.SceneManagement;
 using UnityEngine;

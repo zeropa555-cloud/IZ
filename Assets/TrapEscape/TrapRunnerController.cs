@@ -1,3 +1,9 @@
+// ============================================================================
+// İZ · TrapRunnerController.cs
+// Mekanik: İlk prototip: kaçan oyuncunun hareketi.
+// Neden:   Eski sürümün parçası; İZ'de yerini IZRunner aldı.
+// ============================================================================
+
 using UnityEngine;
 using UnityEngine.InputSystem;
 

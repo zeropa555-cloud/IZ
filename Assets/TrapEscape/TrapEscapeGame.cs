@@ -1,3 +1,10 @@
+// ============================================================================
+// İZ · TrapEscapeGame.cs
+// Mekanik: İlk prototip (Tuzak Odası): bir oyuncu tuzak kurar, diğeri tuzakları görmeden odadan
+//          kaçmaya çalışır.
+// Neden:   İZ'den önceki sürüm; temel fikrin ilk denemesi olarak projede referans için duruyor.
+// ============================================================================
+
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;

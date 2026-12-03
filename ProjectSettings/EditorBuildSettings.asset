@@ -6,6 +6,12 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/IZ/Scenes/IZ_Giris.unity
+    guid: ed5d88b37517cb943a4dddd3fbf54bc5
+  - enabled: 1
+    path: Assets/IZ/Scenes/IZ_Oyun.unity
+    guid: fecf5f7e54a5cae45b44ce4e406b8734
+  - enabled: 1
     path: Assets/Scenes/SampleScene.unity
     guid: 99c9720ab356a0642a771bea13969a05
   m_configObjects:
